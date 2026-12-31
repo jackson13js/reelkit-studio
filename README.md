@@ -48,7 +48,7 @@ Left, the raw take with its pauses and a filler "eh". Right, what ReelKit Studio
 - **Daily tips on Reels, Shorts and TikTok.** Record yourself talking for a minute and get it back with the pauses cut and word-by-word captions, without knowing how to edit.
 - **Small businesses and freelancers.** Explain a product, a service or a common question in a short vertical video, without paying for an editor or an app subscription.
 - **Teachers and course creators.** Turn a short explanation into a captioned clip. The animated scenes (steps, calendar, growth, before/after) help illustrate the point.
-- **Creators in any language.** Captions work in every language Whisper supports. The panel is in English and Spanish.
+- **Creators in any language.** Captions work in every language Whisper supports. The panel is in English, Spanish, Hindi and Indonesian.
 - **Footage you can't upload anywhere.** Client work, unreleased products, internal videos: everything runs on your computer. Nothing leaves it unless you add an optional key and ask for a cloud feature yourself.
 - **Claude Code users.** Edit by chatting ("cut the first 3 seconds and add a zoom when I say the price") and watch each change appear in the panel.
 
@@ -88,7 +88,7 @@ Competitor details as of December 2026; check their sites for current plans.
 - **3 edits to choose from**: Clean, Viral and Animated, each one a JSON file you can copy and change.
 - **Edit with timestamps**: "12", "12.5", "0:12" or "1:05". Zooms, cuts, volume, effects, sound effects, scenes, music. Undo and redo.
 - **Voice commands**: recorded in the browser and transcribed with Whisper on your machine.
-- **13 animated scenes** (growth, steps, calendar, money, before/after…) in 6 drawing styles: oil, watercolor, paper, chalk, neon and flat.
+- **14 animated scenes** (growth, steps, calendar, money, star rating, before/after…) in 6 drawing styles: oil, watercolor, paper, chalk, neon and flat.
 - **Sound with no licensing trouble**: 13 sound effects and 5 music genres, all synthesized by code. Music ducks under your voice.
 - **Claude Code plugin**: 16 MCP tools. Changes made by Claude appear live in the panel.
 - **Optional keys** for faster or extra features: OpenAI (cloud transcription), ElevenLabs (sound effects), APIMart (images and video). Nothing is required. Any key you add (APIMart, ElevenLabs or OpenAI) is stored only on your computer, in `~/ReelKit/config.json`, and is never sent to the browser or to anyone other than that provider.
@@ -129,13 +129,15 @@ reelkit render <id>
 
 **What do I need on my computer?** Windows 10/11, macOS or Linux, about 2 GB free, and Chrome, Chromium or Edge. An NVIDIA GPU makes transcription faster but is not required.
 
-**Which languages?** Captions work in any language Whisper supports. The panel is in English and Spanish and follows your browser language. Adding a language is one file, `i18n/<code>.json`, and more than a dozen are open as [good first issues](https://github.com/thedestructorrrr/reelkit-studio/labels/good%20first%20issue+label%3Ai18n).
+**Which languages?** Captions work in any language Whisper supports. The panel is in English, Spanish, Hindi and Indonesian and follows your browser language. Adding a language is one file, `i18n/<code>.json`, and more than a dozen are open as [good first issues](https://github.com/thedestructorrrr/reelkit-studio/labels/good%20first%20issue+label%3Ai18n).
 
 **How do I uninstall it?** Delete the `ReelKit` folder in your user folder and the shortcut.
 
 ## Contributing
 
 The fastest way in is to add a caption style, an effect, a scene, a sound or a translation: each one is a single file, and contributors are credited by name in the [gallery](docs/GALERIA.md) and below. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and pick one of the [good first issues](https://github.com/thedestructorrrr/reelkit-studio/labels/good%20first%20issue). **One good first issue per person**, so there is room for everyone who is starting out; after that, any other issue is yours to take.
+
+If ReelKit Studio is useful to you, a star on GitHub helps other people find it.
 
 ## Contributors
 

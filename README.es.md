@@ -48,7 +48,7 @@ A la izquierda, la toma en bruto, con sus pausas y algún "eh". A la derecha, lo
 - **Consejos diarios en Reels, Shorts y TikTok.** Te grabas hablando un minuto y lo recuperas sin pausas y con subtítulos palabra a palabra, sin saber editar.
 - **Pequeños negocios y autónomos.** Explicar un producto, un servicio o una duda frecuente en un vídeo vertical corto, sin pagar a un editor ni una suscripción.
 - **Profesores y creadores de cursos.** Convertir una explicación corta en un clip con subtítulos. Las escenas animadas (pasos, calendario, crecimiento, antes y después) ayudan a ilustrar la idea.
-- **Creadores en cualquier idioma.** Los subtítulos funcionan en todos los idiomas que entiende Whisper. El panel está en español e inglés.
+- **Creadores en cualquier idioma.** Los subtítulos funcionan en todos los idiomas que entiende Whisper. El panel está en español, inglés, hindi e indonesio.
 - **Vídeos que no puedes subir a ningún sitio.** Trabajos de clientes, productos sin lanzar, vídeos internos: todo pasa en tu ordenador. No sale nada salvo que añadas una clave opcional y pidas tú una función en la nube.
 - **Quien usa Claude Code.** Editar hablando ("corta los 3 primeros segundos y pon un zoom cuando digo el precio") y ver cada cambio en el panel.
 
@@ -88,7 +88,7 @@ Datos de la competencia a diciembre de 2026; mira sus webs para los planes actua
 - **3 montajes para elegir**: Limpio, Viral y Animado. Cada uno es un JSON que puedes copiar y cambiar.
 - **Edición con tiempos**: "12", "12,5", "0:12" o "1:05". Zooms, cortes, volumen, efectos, sonidos, escenas y música. Con deshacer y rehacer.
 - **Órdenes por voz**: se graban en el navegador y se transcriben con Whisper en tu ordenador.
-- **13 escenas animadas** (crecimiento, pasos, calendario, dinero, antes y después…) en 6 estilos de dibujo: óleo, acuarela, papel, tiza, neón y plano.
+- **14 escenas animadas** (crecimiento, pasos, calendario, dinero, estrellas de reseña, antes y después…) en 6 estilos de dibujo: óleo, acuarela, papel, tiza, neón y plano.
 - **Sonido sin problemas de licencias**: 13 efectos de sonido y 5 géneros de música, todo sintetizado con código. La música baja sola cuando hablas.
 - **Plugin de Claude Code**: 16 herramientas MCP. Lo que cambia Claude aparece en directo en el panel.
 - **Claves opcionales** para ir más rápido o tener más cosas: OpenAI (transcribir en la nube), ElevenLabs (efectos de sonido) y APIMart (imágenes y vídeo). Ninguna es obligatoria. La clave que pongas (APIMart, ElevenLabs u OpenAI) se guarda solo en tu ordenador, en `~/ReelKit/config.json`, y nunca se manda al navegador ni a nadie más que a ese proveedor.
@@ -129,13 +129,15 @@ reelkit render <id>
 
 **¿Qué necesito?** Windows 10/11, macOS o Linux, unos 2 GB libres y Chrome, Chromium o Edge. Con una tarjeta gráfica NVIDIA transcribe más rápido, pero no hace falta.
 
-**¿En qué idiomas?** Los subtítulos, en cualquier idioma que entienda Whisper. El panel está en español e inglés y sigue el idioma del navegador. Añadir un idioma es un solo archivo, `i18n/<código>.json`, y hay más de una docena abiertos como [issues para empezar](https://github.com/thedestructorrrr/reelkit-studio/labels/good%20first%20issue+label%3Ai18n).
+**¿En qué idiomas?** Los subtítulos, en cualquier idioma que entienda Whisper. El panel está en español, inglés, hindi e indonesio y sigue el idioma del navegador. Añadir un idioma es un solo archivo, `i18n/<código>.json`, y hay más de una docena abiertos como [issues para empezar](https://github.com/thedestructorrrr/reelkit-studio/labels/good%20first%20issue+label%3Ai18n).
 
 **¿Cómo lo desinstalo?** Borra la carpeta `ReelKit` de tu usuario y el acceso directo.
 
 ## Colaborar
 
 Lo más fácil para empezar es crear un estilo de subtítulos, un efecto, una escena, un sonido o una traducción: cada uno es un solo archivo y quien lo hace sale con su nombre en la [galería](docs/GALERIA.md) y aquí abajo. Empieza por [CONTRIBUTING.md](CONTRIBUTING.md) y elige uno de los [issues para empezar](https://github.com/thedestructorrrr/reelkit-studio/labels/good%20first%20issue). **Un issue para empezar por persona**, para que haya sitio para todos los que empiezan; después, cualquier otro issue es tuyo.
+
+Si ReelKit Studio te sirve, una estrella en GitHub ayuda a que otra gente lo encuentre.
 
 ## Colaboradores
 
